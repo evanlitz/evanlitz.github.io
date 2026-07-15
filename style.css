@@ -398,6 +398,67 @@ h2 {
   color: var(--accent);
 }
 
+/* ── Certifications ── */
+
+.cert-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cert-card {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  max-width: 720px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px 36px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.cert-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.cert-badge {
+  flex-shrink: 0;
+  width: 140px;
+  height: auto;
+}
+
+.cert-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cert-body h3 {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.cert-meta {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.cert-id {
+  font-size: 14px;
+  color: var(--text-muted);
+  word-break: break-all;
+}
+
+.cert-body .card-link {
+  margin-top: 6px;
+}
+
 /* ── Contact ── */
 
 .contact-inner {
@@ -509,6 +570,12 @@ footer span {
 
   .skills-grid {
     grid-template-columns: 1fr;
+  }
+
+  .cert-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
   }
 
   nav {

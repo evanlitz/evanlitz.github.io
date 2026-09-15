@@ -429,6 +429,28 @@ h2 {
   height: auto;
 }
 
+.edu-list {
+  align-items: center;
+}
+
+.edu-list .cert-card {
+  width: 100%;
+  max-width: 880px;
+  padding: 44px 52px;
+  gap: 48px;
+}
+
+.edu-list .cert-body h3 {
+  font-size: 26px;
+}
+
+.edu-logo {
+  flex-shrink: 0;
+  width: 124px;
+  height: 124px;
+  object-fit: contain;
+}
+
 .cert-body {
   display: flex;
   flex-direction: column;
@@ -453,6 +475,11 @@ h2 {
   font-size: 14px;
   color: var(--text-muted);
   word-break: break-all;
+}
+
+.edu-detail {
+  font-size: 14px;
+  color: var(--text-muted);
 }
 
 .cert-body .card-link {
@@ -578,7 +605,22 @@ footer span {
     gap: 20px;
   }
 
+  .edu-list .cert-card {
+    padding: 36px 24px;
+    gap: 24px;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    padding-block: 14px;
+    gap: 8px;
+  }
+
   nav {
-    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 18px;
   }
 }

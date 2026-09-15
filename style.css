@@ -352,6 +352,22 @@ h2 {
   color: var(--accent-hover);
 }
 
+.card:has(.card-link--site) {
+  position: relative;
+  cursor: pointer;
+}
+
+.card-link--site::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.card:has(.card-link--site) .card-link:not(.card-link--site) {
+  position: relative;
+  z-index: 1;
+}
+
 /* ── Skills ── */
 
 .skills-grid {

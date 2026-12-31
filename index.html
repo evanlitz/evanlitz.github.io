@@ -52,11 +52,11 @@
         <div class="hero-content">
           <h1>Evan Litzer</h1>
           <p class="subtitle">M.S. Computer Science Student &mdash; Indiana University</p>
-          <p class="bio">
-            I grew up solving hard problems for fun, whether it be trivia nights, logic puzzles, or anything with a curious solution. Programming was the next natural step for me, and brought this passion into my career.
-            That same pull toward mastering something difficult follows me outside of coding too, whether it's trying to be the next Travis Barker on the drumset or Arnold Schwarzenegger at the gym. Hunting for the next hard problem is what's got me looking for my next opportunity to 
-            put that itch to solving something real. This is my portfolio page where I log my project work. Reach out if you want to talk more!
-          </p>
+          <div class="bio">
+            <p>Hi, I'm Evan.</p>
+            <p>I'm a CS master's student at Indiana University who likes building things with AI. I'm looking for a summer 2027 internship in AI/ML or software engineering.</p>
+            <p>Take a look around, and email me at <a href="mailto:evan@litzer.com">evan@litzer.com</a> if you'd like to talk.</p>
+          </div>
           <div class="hero-links">
             <a href="evanlitz_resume.pdf" target="_blank" rel="noopener" class="btn">Resume</a>
             <a href="https://github.com/evanlitz" target="_blank" rel="noopener" class="text-link">GitHub</a>
@@ -77,57 +77,6 @@
           <h2>Projects</h2>
         </div>
         <div class="project-grid">
-
-          <article class="card">
-            <img src="images/chess.png" alt="Autonomous Chess Robot — UR10e arm over a physical chess board" class="card-thumb" style="object-position: center 35%;" />
-            <div class="card-body">
-              <div class="card-top">
-                <h3>Autonomous Chess Robot</h3>
-                <div class="tags">
-                  <span class="tag">Python</span>
-                  <span class="tag">ROS</span>
-                  <span class="tag">Team Development</span>
-                </div>
-              </div>
-              <p>Senior capstone integrating a UR10e robotic arm with a full perception-to-motion pipeline: a PyTorch model classifies all 64 squares from a calibrated camera feed, Stockfish drives game logic, and MuJoCo simulates the pick-and-place execution.</p>
-              <div class="card-links">
-                <a href="https://github.com/evanlitz/Autonomous-Chess-Robot" target="_blank" rel="noopener" class="card-link">View on GitHub &rarr;</a>
-                <a href="https://seniord.cs.iastate.edu/2026-March-9/" target="_blank" rel="noopener" class="card-link card-link--site">Visit Website &rarr;</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card">
-            <img src="images/bracket.png" alt="Bracket Model — NCAA tournament simulator dashboard" class="card-thumb" />
-            <div class="card-body">
-              <div class="card-top">
-                <h3>Bracket Model</h3>
-                <div class="tags">
-                  <span class="tag">Python</span>
-                  <span class="tag">FastAPI</span>
-                  <span class="tag">ML</span>
-                </div>
-              </div>
-              <p>Gradient-boosted model trained on 23 seasons of NCAA tournament data, hitting 71.4% accuracy via leave-year-out cross-validation — beating KenPom's efficiency rating alone (65%) and seed-based picks (58%). Built with a FastAPI backend serving a HistGradientBoostingClassifier over precomputed feature differentials, with a Vite + vanilla JS frontend for bracket simulations and team similarity search.</p>
-              <a href="https://github.com/evanlitz/Bracket_Model" target="_blank" rel="noopener" class="card-link">View on GitHub &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <img src="images/s3.jpg" alt="S3 Secure File System — architecture diagram" class="card-thumb" />
-            <div class="card-body">
-              <div class="card-top">
-                <h3>S3 Secure File System</h3>
-                <div class="tags">
-                  <span class="tag">JavaScript</span>
-                  <span class="tag">AWS S3</span>
-                  <span class="tag">Security</span>
-                </div>
-              </div>
-              <p>Built for Iowa State's cloud security course (CS459): a secure file storage system on AWS S3 with access-controlled uploads, designed to close the gap between convenient cloud storage and least-privilege security.</p>
-              <a href="https://github.com/evanlitz/S3-Secure-File-System" target="_blank" rel="noopener" class="card-link">View on GitHub &rarr;</a>
-            </div>
-          </article>
 
           <article class="card">
             <img src="images/iumcp.webp" alt="Coursework MCP — Indiana University trident above the letters MCP" class="card-thumb" style="object-fit: contain; background: #fff;" />
@@ -165,6 +114,41 @@
           </article>
 
           <article class="card">
+            <img src="images/chess.png" alt="Autonomous Chess Robot — UR10e arm over a physical chess board" class="card-thumb" style="object-position: center 35%;" />
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Autonomous Chess Robot</h3>
+                <div class="tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">ROS</span>
+                  <span class="tag">Team Development</span>
+                </div>
+              </div>
+              <p>Senior capstone integrating a UR10e robotic arm with a full perception-to-motion pipeline: a PyTorch model classifies all 64 squares from a calibrated camera feed, Stockfish drives game logic, and MuJoCo simulates the pick-and-place execution.</p>
+              <div class="card-links">
+                <a href="https://github.com/evanlitz/Autonomous-Chess-Robot" target="_blank" rel="noopener" class="card-link">View on GitHub &rarr;</a>
+                <a href="https://seniord.cs.iastate.edu/2026-March-9/" target="_blank" rel="noopener" class="card-link card-link--site">Visit Website &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/bracket.png" alt="Bracket Model — NCAA tournament simulator dashboard" class="card-thumb" />
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Bracket Model</h3>
+                <div class="tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">FastAPI</span>
+                  <span class="tag">ML</span>
+                </div>
+              </div>
+              <p>Gradient-boosted model trained on 23 seasons of NCAA tournament data, hitting 71.4% accuracy via leave-year-out cross-validation — beating KenPom's efficiency rating alone (65%) and seed-based picks (58%). Built with a FastAPI backend serving a HistGradientBoostingClassifier over precomputed feature differentials, with a Vite + vanilla JS frontend for bracket simulations and team similarity search.</p>
+              <a href="https://github.com/evanlitz/Bracket_Model" target="_blank" rel="noopener" class="card-link">View on GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
             <img src="images/ar4mk5.png" alt="AR4 MK5 six-axis robot arm CAD model" class="card-thumb" />
             <div class="card-body">
               <div class="card-top">
@@ -177,6 +161,22 @@
               </div>
               <p>A six-axis AR4 MK5 robot arm my father and I are building. He handles fabrication and assembly while I work the software side. I simulate the arm to validate kinematics and motion planning before anything moves, then program the movement routines that drive the physical build.</p>
               <a href="https://github.com/evanlitz/Homemade_Robot" target="_blank" rel="noopener" class="card-link">View on GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="images/s3.jpg" alt="S3 Secure File System — architecture diagram" class="card-thumb" />
+            <div class="card-body">
+              <div class="card-top">
+                <h3>S3 Secure File System</h3>
+                <div class="tags">
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">AWS S3</span>
+                  <span class="tag">Security</span>
+                </div>
+              </div>
+              <p>A file-sharing web app built for Iowa State's cloud security course (CS459). Files are encrypted in the browser with AES-256-GCM before they reach AWS S3, and users can share them with each other by email. Built with React, using Cognito for sign-in and DynamoDB for file metadata.</p>
+              <a href="https://github.com/evanlitz/S3-Secure-File-System" target="_blank" rel="noopener" class="card-link">View on GitHub &rarr;</a>
             </div>
           </article>
 

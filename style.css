@@ -180,6 +180,14 @@ nav a:hover {
   margin-bottom: 36px;
 }
 
+.bio p + p {
+  margin-top: 14px;
+}
+
+.bio a {
+  color: var(--accent);
+}
+
 .hero-links {
   display: flex;
   align-items: center;
